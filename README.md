@@ -12,12 +12,14 @@ A Streamlit application for question answering over uploaded PDF documents using
 
 ## Infrastructure
 
-- **Render** hosts the current web application.
-- **Docker** and Docker Compose provide a repeatable runtime.
-- GitHub workflow configuration is included for deployment automation.
+- Docker image: `ahilxdesigns/pdf-ai-assistant:latest`
+- **Render** runs the live Docker image from the ahilxdesigns-owned provider account.
+- Docker Compose provides a repeatable local runtime.
 - Model and provider values must be supplied through platform environment variables.
 
-Current deployment: [https://pdf-ai-assistant.onrender.com/](https://pdf-ai-assistant.onrender.com/)
+Live application: [https://pdf-ai-assistant.onrender.com/](https://pdf-ai-assistant.onrender.com/)
+
+The Render free instance may take 50 seconds or more to wake after inactivity.
 
 ## Local development
 
