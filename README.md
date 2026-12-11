@@ -1,27 +1,29 @@
-# DOQ-AI-Agent
+# Doc Embeddings
 
-![stack: Python](https://img.shields.io/badge/stack-Python-3776AB) ![stack: Dockerfile](https://img.shields.io/badge/stack-Dockerfile-555) ![license: MIT](https://img.shields.io/badge/license-MIT-2ea44f)
+A Streamlit application for question answering over uploaded PDF documents using embeddings and retrieval.
 
-Chat with your PDFs! An AI-powered Streamlit app for smart document Q&A, employing a specialized information retrieval method (similar to RAG) with LangChain and Hugging Face.
+## Stack
 
-## Overview
+- Python and Streamlit
+- LangChain
+- FAISS vector search
+- Hugging Face and Sentence Transformers
+- PyMuPDF
 
-This repository contains the source code and supporting files for **DOQ-AI-Agent**.
+## Infrastructure
 
-## Getting started
+- **Render** hosts the current web application.
+- **Docker** and Docker Compose provide a repeatable runtime.
+- GitHub workflow configuration is included for deployment automation.
+- Model and provider values must be supplied through platform environment variables.
+
+Current deployment: [https://pdf-ai-assistant.onrender.com/](https://pdf-ai-assistant.onrender.com/)
+
+## Local development
 
 ```bash
-git clone https://github.com/Thousifibrahim/DOQ-AI-Agent.git
-cd DOQ-AI-Agent
+pip install -r requirements.txt
+streamlit run app.py
 ```
 
-Check the repository files for the project-specific entry point and setup requirements. Do not commit credentials, API keys, or private configuration files.
-
-## Project links
-
-- [Source code](https://github.com/Thousifibrahim/DOQ-AI-Agent)
-- [Issues and discussions](https://github.com/Thousifibrahim/DOQ-AI-Agent/issues)
-
-## License
-
-See the repository's `LICENSE` file, when present.
+Do not commit provider keys, model tokens, or uploaded documents containing sensitive information.
